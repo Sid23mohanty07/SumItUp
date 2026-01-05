@@ -14,7 +14,7 @@ CORS(app)
 
 @app.route("/")
 def home():
-    return {"status": "API Running 🚀"}
+    return {"status": "Backend API Running 🚀"}
 
 
 @app.route("/analyze", methods=["POST"])
