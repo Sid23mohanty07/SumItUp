@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+tts_files/
+*.mp3
+*.log
+.DS_Store
+.env
